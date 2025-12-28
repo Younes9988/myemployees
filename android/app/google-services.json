@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "723559172492",
+    "project_id": "fir-app-18872",
+    "storage_bucket": "fir-app-18872.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723559172492:android:08292c1ec5dfde3896eea9",
+        "android_client_info": {
+          "package_name": "app.FireBase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLN46eXTpgWQUrz9IZ34fQhhyW90MAowI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723559172492:android:73ee71aa9c91c73396eea9",
+        "android_client_info": {
+          "package_name": "com.example.gestion_employe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLN46eXTpgWQUrz9IZ34fQhhyW90MAowI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
